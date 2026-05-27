@@ -1,0 +1,11 @@
+version: 1
+
+project:
+  title: Data Science in Chemical Engineering
+  toc:
+    - file: Introduction.ipynb
+    - file: Section_1_foundations_of_data_science.ipynb
+    - file: Section_3.ipynb
+
+site:
+  template: book-theme
